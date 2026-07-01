@@ -1,0 +1,32 @@
+# Ambiente virtual
+.venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code
+.vscode/
+
+# Distribuição (arquivos gerados)
+dist/
+
+# Arquivos temporários do Excel/LibreOffice
+~$*.xlsx
+.~lock.*
+*.tmp
+
+# Logs
+*.log
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Cobertura e testes
+.coverage
+.pytest_cache/
+
+# Build
+build/
